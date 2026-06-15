@@ -1,16 +1,15 @@
-## Hi there 👋
+# Scarlet Technology | Software Development Studio
 
-<!--
-**RayNguyen23/RayNguyen23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hello! 🔈 I'm a freelance software developer available for hire. I build web apps, mobile apps, AI solutions, and business tools.
 
-Here are some ideas to get you started:
+�(� Web: React, NextJS, ViteJS/React
+ⴁ Mobile: React Native, Flutter
+ⴁ Backend: NestJS, Express, MySQL, Redis
+ⴁ AI: AI agents, chatbots, automation (Python, LangChain)
+ⴁ Blockchain: Smart contracts, dApp ()
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+� I Mini Project: $200/*
+ⴁ Hourly Rate: $20/hr\nⴁ Complex Project: $200+
+
+🖕 Portfolio : https://scarlet-technology.com
+🖑 scarlettechnologyvn@gmail.com
